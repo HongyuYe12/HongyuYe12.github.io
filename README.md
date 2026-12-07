@@ -14,13 +14,13 @@ Ye Hongyu 的双语个人网站，用于展示数字作品、摄影作品与联�
 - SpektraLab 原图／胶片拖动对比与滚动颗粒放大
 - GitHub Pages 公开访问
 
-## 计算机项目
+## 数字作品
 
 - **SpektraLab** — 从 RAW、光谱胶片模拟到相纸印放的开源 Windows 数字暗房
 - **Monocular Depth Robustness** — 单目深度估计鲁棒性与深度引导自动对焦研究
-- **Cabinet AI Assistant** — 面向资料整理、信息检索与日常工作流的个人 AI 助手
+- **Cabinet AI Assistant** — 连接 DXF 图纸、AI 设计建议、CAD 生成与施工视觉核验的橱柜设计平台
 - **MinerU** — 将 PDF 转换为可检索 Markdown，并维护可靠的原始页码映射
-- **The Auctioneer** — 围绕拍卖流程、出价互动与信息展示构建的应用项目
+- **The Auctioneer** — 围绕探索、鉴定、库存与现场拍卖构建的 30 天 JavaFX 经营游戏
 
 ## 技术栈
 
@@ -29,6 +29,7 @@ Ye Hongyu 的双语个人网站，用于展示数字作品、摄影作品与联�
 - Vanilla JavaScript（ES Modules）
 - SVG / WebP 图像资源
 - GitHub Pages
+- Cloudflare Web Analytics
 
 ## 本地运行
 
@@ -40,7 +41,7 @@ python -m http.server 8765
 
 ## 构建与发布
 
-根目录就是 GitHub Pages 发布目录，不需要额外构建。修改 `index.html`、`style.css` 或 `script.js` 后提交并推送即可发布。旧 Flutter 工程保留在 `flutter_app/` 中，作为迁移前版本和内容参考。
+根目录就是 GitHub Pages 发布目录，不需要额外构建。修改 `index.html`、`style.css` 或 `script.js` 后提交并推送即可发布。所有栏目和详情页均使用真实分级路径；旧 Flutter 工程保留在 `flutter_app/` 中，作为迁移前版本和视觉参考。
 
 ## 联系方式
 
